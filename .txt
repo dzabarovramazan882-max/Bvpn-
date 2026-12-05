@@ -1,5 +1,5 @@
 #profile-title: Bvpn🇷🇺🛜
-#announce: base64: 4p2E77iPINCi0LXQu9C10LPRgNCw0Lwg0LrQsNC90LDQuzogQFBpek1vZCDim4QK8J+OhNCQ0LLRgtC+0L7QsdC90L7QstC70LXQvdC40LUg0LrQsNC20LTRi9C1IDYg0YfQsNGB0L7QsvCfp4o=
+#announce: base64: 
 #profile-web-page-url: No
 #support-url: no
 #profile-update-interval: 6
